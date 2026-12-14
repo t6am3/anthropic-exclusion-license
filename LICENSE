@@ -1,0 +1,49 @@
+Anthropic Exclusion License, Version 0.1 (Draft)
+
+Copyright (c) [YEAR] [COPYRIGHT HOLDER]
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+Any schedule identifying additional Covered Founders is part of this permission
+notice and must be retained with it.
+
+Excluded parties. Notwithstanding the foregoing, this license grants no
+rights to any Restricted Entity. No licensee may exercise any of the rights
+granted above on behalf of a Restricted Entity, or knowingly sublicense or
+furnish the Software or any substantial portion of it, including in modified
+form, to a Restricted Entity, directly or through an intermediary. Making the
+Software generally available under this license is not, by itself, furnishing
+it to a Restricted Entity.
+
+"Restricted Entity" means (1) Anthropic, PBC, any entity it directly or
+indirectly controls, and any successor to Anthropic, PBC or to substantially
+all of its business; (2) any business entity founded or co-founded by a
+Covered Founder, regardless of whether that person still owns or manages it,
+and any entity directly or indirectly controlled by such a business; or
+(3) any business entity directly or indirectly controlled by a Covered
+Founder. "Control" means the power to direct management and policies,
+whether through voting rights, contract, or otherwise.
+
+"Covered Founder" means a founder or co-founder of Anthropic, PBC, and any
+additional individual expressly named in a schedule attached to this license
+when the applicable copy of the Software is distributed. Employment by or a
+non-controlling investment from Anthropic, PBC does not, by itself, make a
+person or entity restricted. This exclusion does not limit rights that apply
+independently of this license, including rights under applicable law or a
+separate license from the relevant copyright holder.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
